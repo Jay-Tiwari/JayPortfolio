@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jay Tiwari — Software Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Jay Tiwari, Software Developer & B.Sc. IT student building digital experiences that solve real problems.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Editorial Typography: Playfair Display + Cormorant Garamond + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body id="top">
+
+  <!-- =========================================================================
+       NAVIGATION BAR
+       ========================================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="#top" class="brand-logo" aria-label="Jay Tiwari Home">
+        <span class="brand-name">Jay Tiwari</span>
+        <span class="brand-dot">•</span>
+        <span class="brand-role">Developer</span>
+      </a>
+
+      <nav class="nav-links" id="desktopNav" aria-label="Main Navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-cta-wrapper">
+        <a href="#contact" class="btn-nav-cta">
+          <span>Let's Talk</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-nav-links">
+        <a href="#top" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <p class="mobile-menu-contact">jaytiwari.sphs@gmail.com</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================================
+         HERO SECTION — PINNED SCROLL CINEMATIC STORYTELLING
+         ========================================================================= -->
+    <section class="hero-scroll-section" id="heroScrollSection" aria-label="Introduction & Overview">
+      <!-- Anchor target for About nav link, placed at top of section -->
+      <div id="about" aria-hidden="true" style="position:absolute;top:0;left:0;"></div>
+      
+      <!-- Top Scroll Progress Line Indicator -->
+      <div class="progress-line-track" aria-hidden="true">
+        <div class="progress-line-bar" id="progressBar"></div>
+      </div>
+
+      <div class="hero-pin-container" id="heroPinContainer">
+        
+        <!-- Subtle Ambient Background Light -->
+        <div class="ambient-glow" aria-hidden="true"></div>
+
+        <!-- Initial Centered Typography (Phase 1) -->
+        <div class="hero-initial-overlay" id="initialOverlay">
+          <p class="hero-eyebrow">PORTFOLIO &bull; 2026</p>
+          <h1 class="hero-title">JAY TIWARI</h1>
+          <p class="hero-subtitle">SOFTWARE DEVELOPER</p>
+          <p class="hero-quote">“Building digital experiences that solve real problems.”</p>
+        </div>
+
+        <!-- Scroll Indicator (Phase 1) -->
+        <div class="hero-scroll-indicator" id="scrollIndicator" aria-hidden="true">
+          <span class="scroll-text">SCROLL TO DISCOVER</span>
+          <div class="scroll-mouse-icon">
+            <span class="scroll-wheel"></span>
+          </div>
+        </div>
+
+        <!-- Three-Column Grid: Left Content | Center Image | Right Content -->
+        <div class="hero-three-col-grid">
+          
+          <!-- ==================== LEFT COLUMN ==================== -->
+          <div class="hero-col hero-col-left" id="heroColLeft">
+            
+            <!-- Phase 2: Introduction -->
+            <div class="story-panel" id="panelIntroLeft">
+              <span class="panel-tag">INTRODUCTION</span>
+              <h2 class="panel-heading">Hey, I'm <span class="text-accent italic">Jay.</span></h2>
+              <p class="panel-body">
+                I'm a B.Sc. Information Technology student and software developer passionate about building scalable web applications and meaningful digital experiences.
+              </p>
+            </div>
+
+            <!-- Phase 3: Profile Details (Education & Experience) -->
+            <div class="story-panel" id="panelDetailsLeft">
+              <span class="panel-tag">BACKGROUND</span>
+              
+              <div class="editorial-card">
+                <div class="card-meta">
+                  <span class="card-badge">EDUCATION</span>
+                </div>
+                <h3 class="card-title">B.Sc. Information Technology</h3>
+                <p class="card-subtitle">Thakur Ramnarayan College of Arts & Commerce</p>
+                <p class="card-detail">Focusing on Software Engineering, Relational Database Systems, Data Structures, and Modern Web Architecture.</p>
+              </div>
+
+              <div class="editorial-card">
+                <div class="card-meta">
+                  <span class="card-badge highlight">EXPERIENCE</span>
+                </div>
+                <h3 class="card-title">Software Developer Intern</h3>
+                <p class="card-subtitle">SDAC Infotech</p>
+                <p class="card-detail">Engineering full-stack web applications, RESTful endpoints, relational database workflows, and production features.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ==================== CENTER COLUMN (PROFILE PHOTOGRAPH) ==================== -->
+          <div class="hero-col hero-col-center" id="heroColCenter">
+            <div class="profile-frame" id="profileFrame">
+              <div class="profile-frame-inner">
+                <img src="images/profile.jpeg" alt="Jay Tiwari - Software Developer" id="profilePhoto" width="340" height="460">
+                <div class="profile-vignette" aria-hidden="true"></div>
+              </div>
+              <div class="profile-border-accent" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- ==================== RIGHT COLUMN ==================== -->
+          <div class="hero-col hero-col-right" id="heroColRight">
+            
+            <!-- Phase 2: Skills Overview -->
+            <div class="story-panel" id="panelIntroRight">
+              <span class="panel-tag">SPECIALIZATION</span>
+              <h2 class="panel-heading">Technical <span class="text-accent italic">Proficiency</span></h2>
+              
+              <div class="skills-editorial-list">
+                <div class="skill-category-item">
+                  <span class="skill-cat-title">Frontend</span>
+                  <p class="skill-cat-items">HTML, CSS, JavaScript, React.js</p>
+                </div>
+                <div class="skill-category-item">
+                  <span class="skill-cat-title">Backend</span>
+                  <p class="skill-cat-items">Node.js, Express.js, Java, JSP, Servlets</p>
+                </div>
+              </div>
+
+              <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Available for Developer Opportunities</span>
+              </div>
+            </div>
+
+            <!-- Phase 3: Detailed Technical Skills -->
+            <div class="story-panel" id="panelDetailsRight">
+              <span class="panel-tag">CORE STACK</span>
+              
+              <div class="skills-editorial-list">
+                <div class="skill-category-item">
+                  <span class="skill-cat-title">Database</span>
+                  <p class="skill-cat-items">MySQL, PostgreSQL, MongoDB</p>
+                </div>
+                <div class="skill-category-item">
+                  <span class="skill-cat-title">Tools & Platforms</span>
+                  <p class="skill-cat-items">Git, GitHub, VS Code, Eclipse</p>
+                </div>
+                <div class="skill-category-item highlight-item">
+                  <span class="skill-cat-title">Architecture & Focus</span>
+                  <p class="skill-cat-items">MVC Architecture, RESTful APIs, Clean Code, Performance</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Mobile Fallback / Stack View (Ensures natural scrolling on small mobile devices) -->
+      <div class="hero-mobile-flow" id="heroMobileFlow">
+        <div class="mobile-profile-wrap">
+          <div class="mobile-profile-frame">
+            <img src="images/profile.jpeg" alt="Jay Tiwari" width="260" height="340">
+          </div>
+        </div>
+
+        <div class="mobile-intro-block">
+          <p class="panel-tag">INTRODUCTION</p>
+          <h2 class="panel-heading">Hey, I'm <span class="text-accent italic">Jay.</span></h2>
+          <p class="panel-body">
+            I'm a B.Sc. Information Technology student and software developer passionate about building scalable web applications and meaningful digital experiences.
+          </p>
+        </div>
+
+        <div class="mobile-section-block">
+          <p class="panel-tag">EDUCATION & EXPERIENCE</p>
+          <div class="editorial-card">
+            <h3 class="card-title">B.Sc. Information Technology</h3>
+            <p class="card-subtitle">Thakur Ramnarayan College of Arts & Commerce</p>
+          </div>
+          <div class="editorial-card" style="margin-top:16px;">
+            <h3 class="card-title">Software Developer Intern</h3>
+            <p class="card-subtitle">SDAC Infotech</p>
+          </div>
+        </div>
+
+        <div class="mobile-section-block">
+          <p class="panel-tag">TECHNICAL SKILLS</p>
+          <div class="skills-editorial-list">
+            <div class="skill-category-item">
+              <span class="skill-cat-title">Frontend</span>
+              <p class="skill-cat-items">HTML, CSS, JavaScript, React.js</p>
+            </div>
+            <div class="skill-category-item">
+              <span class="skill-cat-title">Backend</span>
+              <p class="skill-cat-items">Node.js, Express.js, Java, JSP, Servlets</p>
+            </div>
+            <div class="skill-category-item">
+              <span class="skill-cat-title">Database</span>
+              <p class="skill-cat-items">MySQL, PostgreSQL, MongoDB</p>
+            </div>
+            <div class="skill-category-item">
+              <span class="skill-cat-title">Tools</span>
+              <p class="skill-cat-items">Git, GitHub, VS Code, Eclipse</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================================================
+         PROJECTS SECTION
+         ========================================================================= -->
+    <section class="projects-section" id="projects" aria-label="Selected Projects">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <p class="section-eyebrow">SELECTED WORK</p>
+          <h2 class="section-title">Projects built with <span class="text-accent italic">curiosity, code, and purpose.</span></h2>
+          <p class="section-subtitle">A curated collection of full-stack systems, architectural explorations, and intelligent applications.</p>
+        </div>
+
+        <div class="projects-grid">
+          
+          <!-- Project 1: Port Management System -->
+          <article class="project-editorial-card" data-project="port-management-system">
+            <div class="project-media-wrapper">
+              <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&q=80" alt="Port Management System Screenshot" loading="lazy" class="project-image">
+              <div class="project-media-overlay"></div>
+              <div class="project-tech-badges">
+                <span>Java</span>
+                <span>JSP</span>
+                <span>MySQL</span>
+                <span>MVC</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="project-index">01 &bull; LOGISTICS</span>
+                <div class="project-arrow-btn" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </div>
+              </div>
+
+              <h3 class="project-name">Port Management System</h3>
+              <p class="project-summary">
+                A robust maritime operations platform architected with Java and JSP using the MVC architectural pattern. Streamlines vessel scheduling, container cargo handling, and real-time dock allocation.
+              </p>
+
+              <div class="project-actions">
+                <a href="https://github.com/jaytiwari/port-management-system" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-ghost" aria-label="View source code on GitHub for Port Management System">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>Source Code</span>
+                </a>
+                <button type="button" class="btn-action btn-action-accent open-modal-trigger" data-project-ref="port-management-system">
+                  <span>Project Details</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Apni Kheti -->
+          <article class="project-editorial-card" data-project="apni-kheti">
+            <div class="project-media-wrapper">
+              <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1200&q=80" alt="Apni Kheti Agritech Platform Screenshot" loading="lazy" class="project-image">
+              <div class="project-media-overlay"></div>
+              <div class="project-tech-badges">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+                <span>Supabase</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="project-index">02 &bull; AGRITECH</span>
+                <div class="project-arrow-btn" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </div>
+              </div>
+
+              <h3 class="project-name">Apni Kheti</h3>
+              <p class="project-summary">
+                A modern digital agricultural marketplace connecting regional farmers with verified buyers and procurement centres. Facilitates transparent mandi slot booking, digital tokens, and instant payouts.
+              </p>
+
+              <div class="project-actions">
+                <a href="https://github.com/jaytiwari/apni-kheti" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-ghost" aria-label="View source code on GitHub for Apni Kheti">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>Source Code</span>
+                </a>
+                <a href="https://apni-kheti-demo.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-accent" aria-label="Visit Live Demo of Apni Kheti">
+                  <span>Live Demo</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: ScamShield -->
+          <article class="project-editorial-card" data-project="scamshield">
+            <div class="project-media-wrapper">
+              <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80" alt="ScamShield AI Security Detector Screenshot" loading="lazy" class="project-image">
+              <div class="project-media-overlay"></div>
+              <div class="project-tech-badges">
+                <span>AI / NLP</span>
+                <span>Node.js</span>
+                <span>Python</span>
+                <span>Security</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="project-index">03 &bull; AI SECURITY</span>
+                <div class="project-arrow-btn" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </div>
+              </div>
+
+              <h3 class="project-name">ScamShield</h3>
+              <p class="project-summary">
+                An AI-based job and internship scam detector protecting early-career students. Analyzes employment listings, recruiter email domains, and predatory payment demands using NLP classification.
+              </p>
+
+              <div class="project-actions">
+                <a href="https://github.com/jaytiwari/scamshield" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-ghost" aria-label="View source code on GitHub for ScamShield">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>Source Code</span>
+                </a>
+                <button type="button" class="btn-action btn-action-accent open-modal-trigger" data-project-ref="scamshield">
+                  <span>Project Details</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: SkillSwap -->
+          <article class="project-editorial-card" data-project="skillswap">
+            <div class="project-media-wrapper">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" alt="SkillSwap Peer Learning Platform Screenshot" loading="lazy" class="project-image">
+              <div class="project-media-overlay"></div>
+              <div class="project-tech-badges">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta-row">
+                <span class="project-index">04 &bull; COLLABORATION</span>
+                <div class="project-arrow-btn" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                </div>
+              </div>
+
+              <h3 class="project-name">SkillSwap</h3>
+              <p class="project-summary">
+                A MERN stack skill exchange platform enabling students and developers to teach what they know and learn what they desire through bi-directional peer matching and verified project milestones.
+              </p>
+
+              <div class="project-actions">
+                <a href="https://github.com/jaytiwari/skillswap" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-ghost" aria-label="View source code on GitHub for SkillSwap">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>Source Code</span>
+                </a>
+                <button type="button" class="btn-action btn-action-accent open-modal-trigger" data-project-ref="skillswap">
+                  <span>Project Details</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         EXPERIENCE SECTION
+         ========================================================================= -->
+    <section class="experience-section" id="experience" aria-label="Work Experience and Education">
+      <div class="section-container">
+        
+        <div class="section-header">
+          <p class="section-eyebrow">CAREER & PATHWAY</p>
+          <h2 class="section-title">Experience & <span class="text-accent italic">Background</span></h2>
+          <p class="section-subtitle">A concise view of software engineering roles, internships, and educational foundations.</p>
+        </div>
+
+        <div class="experience-timeline">
+          
+          <!-- Experience Card: SDAC Infotech -->
+          <div class="timeline-entry reveal-on-scroll">
+            <div class="timeline-bullet" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <span class="timeline-role-badge">INTERNSHIP</span>
+                  <h3 class="timeline-title">Software Developer Intern</h3>
+                  <p class="timeline-company">SDAC Infotech</p>
+                </div>
+                <div class="timeline-date-placeholder">
+                  <span class="date-text">[Internship Dates: e.g., 2024 – Present]</span>
+                </div>
+              </div>
+
+              <div class="timeline-body">
+                <div class="timeline-block">
+                  <span class="block-label">Responsibilities:</span>
+                  <p class="block-text">[Placeholder: Contributed to full-stack engineering routines, backend API integrations, bug triage, and database operations.]</p>
+                </div>
+
+                <div class="timeline-block">
+                  <span class="block-label">Description:</span>
+                  <p class="block-text">[Placeholder: Collaborated closely with senior software engineers on customer-facing modules, code reviews, and performance optimizations.]</p>
+                </div>
+
+                <div class="timeline-block">
+                  <span class="block-label">Technologies Used:</span>
+                  <div class="timeline-tech-tags">
+                    <span>Java</span>
+                    <span>JavaScript</span>
+                    <span>Node.js</span>
+                    <span>MySQL</span>
+                    <span>Git</span>
+                    <span>REST APIs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Foundation: Degree -->
+          <div class="timeline-entry reveal-on-scroll">
+            <div class="timeline-bullet" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <div>
+                  <span class="timeline-role-badge">ACADEMIC DEGREE</span>
+                  <h3 class="timeline-title">B.Sc. Information Technology</h3>
+                  <p class="timeline-company">Thakur Ramnarayan College of Arts & Commerce</p>
+                </div>
+                <div class="timeline-date-placeholder">
+                  <span class="date-text">Undergraduate Program</span>
+                </div>
+              </div>
+
+              <div class="timeline-body">
+                <div class="timeline-block">
+                  <span class="block-label">Core Focus Areas:</span>
+                  <p class="block-text">Database Management Systems, Software Engineering Methodologies, Object-Oriented Programming, and Web Applications Architecture.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         CONTACT SECTION
+         ========================================================================= -->
+    <section class="contact-section" id="contact" aria-label="Contact Jay Tiwari">
+      <div class="section-container">
+        
+        <div class="contact-layout">
+          
+          <!-- Left Column: Editorial Pitch & Direct Links -->
+          <div class="contact-pitch-col reveal-on-scroll">
+            <p class="section-eyebrow">GET IN TOUCH</p>
+            <h2 class="contact-title">LET'S BUILD <br><span class="text-accent italic">SOMETHING GREAT.</span></h2>
+            <p class="contact-desc">
+              Have an idea, opportunity, or project in mind? Let's connect. Whether you are looking for a developer who writes clean code or want to discuss a new collaboration, I would love to hear from you.
+            </p>
+
+            <div class="contact-links-list">
+              <!-- Direct Email -->
+              <a href="mailto:jaytiwari.sphs@gmail.com" class="contact-direct-card" aria-label="Send direct email to jaytiwari.sphs@gmail.com">
+                <div class="contact-card-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <span class="contact-card-label">EMAIL ADDRESS</span>
+                  <p class="contact-card-val">jaytiwari.sphs@gmail.com</p>
+                </div>
+              </a>
+
+              <!-- Social Links -->
+              <div class="social-channels-row">
+                <a href="https://github.com/Jay-Tiwari?tab=repositories" target="_blank" rel="noopener noreferrer" class="social-channel-link" aria-label="Jay Tiwari on GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/jay-tiwari-4b8954329/" target="_blank" rel="noopener noreferrer" class="social-channel-link" aria-label="Jay Tiwari on LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Functional Contact Form with Backend Configuration Guide -->
+          <div class="contact-form-col reveal-on-scroll">
+            <div class="form-container-box">
+              <div class="form-header">
+                <h3 class="form-title">Send a message</h3>
+                <p class="form-note">I typically respond within 24 to 48 hours.</p>
+              </div>
+
+              <div id="formAlert" class="form-alert" style="display:none;" role="alert"></div>
+
+              <!-- Form with Formspree endpoint -->
+              <form id="contactForm" novalidate data-endpoint="https://formspree.io/f/myejglyl">
+                <div class="form-field">
+                  <label for="fName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fName" name="name" placeholder="Jay Tiwari" required autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                  <label for="fEmail">Email Address <span class="req">*</span></label>
+                  <input type="email" id="fEmail" name="email" placeholder="jay@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-field">
+                  <label for="fMsg">Message <span class="req">*</span></label>
+                  <textarea id="fMsg" name="message" rows="5" placeholder="Share project specifications, questions, or opportunities..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit" id="submitBtn">
+                  <span>SEND MESSAGE</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-identity">
+        <span class="footer-brand">Jay Tiwari</span>
+        <span class="footer-sep">•</span>
+        <span class="footer-role">Software Developer</span>
+      </div>
+
+      <div class="footer-nav-social">
+        <a href="https://github.com/Jay-Tiwari?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jay-tiwari-4b8954329/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:jaytiwari.sphs@gmail.com">Email</a>
+      </div>
+
+      <div class="footer-meta">
+        <span class="footer-copyright">&copy; <span id="currentYear">2026</span> Jay Tiwari. All rights reserved.</span>
+        <button type="button" class="btn-back-to-top" id="btnBackToTop" aria-label="Back to top of page">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+          <span class="sr-only">Back to Top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       PROJECT DETAILS MODAL DIALOG
+       ========================================================================= -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <span class="modal-eyebrow">PROJECT SPECIFICATION</span>
+      <h3 class="modal-title" id="modalTitle">Project Title</h3>
+
+      <div class="modal-img-container">
+        <img id="modalImg" src="" alt="Project Preview Screenshot" loading="lazy">
+      </div>
+
+      <div class="modal-section">
+        <span class="modal-section-label">OVERVIEW</span>
+        <p class="modal-description" id="modalDesc"></p>
+      </div>
+
+      <div class="modal-section">
+        <span class="modal-section-label">KEY ARCHITECTURAL HIGHLIGHTS</span>
+        <div class="modal-features-list" id="modalFeatures"></div>
+      </div>
+
+      <div class="modal-section">
+        <span class="modal-section-label">TECHNOLOGY STACK</span>
+        <div class="modal-tech-pills" id="modalTech"></div>
+      </div>
+
+      <div class="modal-footer-actions">
+        <a id="modalGithubBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+          <span>Source Code</span>
+        </a>
+        <a id="modalLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-accent">
+          <span>Live Demo</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
