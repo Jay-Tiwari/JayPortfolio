@@ -305,9 +305,19 @@ function initNavigation() {
   const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
   const sections = document.querySelectorAll('section[id], body#top');
 
-  // Show navbar only after Projects section appears; hide during Hero
+  // Show navbar from the start on mobile (< 768px); on desktop, show only after Projects appears
   function updateHeaderVisibility() {
     if (!header || !projectsSection) return;
+    if (window.innerWidth < 768) {
+      header.classList.add('visible');
+      if (window.scrollY > 20) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+      return;
+    }
+
     const projectsTop = projectsSection.getBoundingClientRect().top;
     if (projectsTop <= 140) {
       header.classList.add('visible', 'scrolled');

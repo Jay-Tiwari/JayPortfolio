@@ -1675,6 +1675,7 @@ body {
   }
   .hero-mobile-flow {
     display: flex;
+    padding-top: calc(var(--header-height) + 16px);
   }
   
   .projects-section, .experience-section, .contact-section {
