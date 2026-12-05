@@ -401,7 +401,7 @@ const projectDataStore = {
       'Database transactional safety and audit-compliant logging'
     ],
     technologies: ['Java', 'JSP', 'Servlets', 'MySQL', 'MVC Architecture', 'Bootstrap'],
-    githubUrl: 'https://github.com/jaytiwari/port-management-system',
+    githubUrl: 'https://github.com/Jay-Tiwari/Port-Management-ERP',
     liveUrl: ''
   },
   'apni-kheti': {
@@ -432,8 +432,8 @@ const projectDataStore = {
     githubUrl: 'https://github.com/jaytiwari/scamshield',
     liveUrl: ''
   },
-  'skillswap': {
-    title: 'SkillSwap',
+  'ingenios': {
+    title: 'Ingenios',
     description: 'A MERN-stack collaborative peer-to-peer knowledge exchange platform for developers and university students. Enables reciprocal barter learning—teach a peer Java in exchange for learning React through milestone tracking and verified skill credentials.',
     image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80',
     features: [
@@ -443,8 +443,8 @@ const projectDataStore = {
       'Community peer reviews and verified proof submissions'
     ],
     technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io'],
-    githubUrl: 'https://github.com/jaytiwari/skillswap',
-    liveUrl: ''
+    githubUrl: 'https://github.com/Jay-Tiwari/Ingenios',
+    liveUrl: 'https://ingenios.vercel.app/'
   }
 };
 
